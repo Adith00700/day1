@@ -1,0 +1,15 @@
+h4{
+    color: rgb(243, 43, 17);
+}
+#hi{
+    color: rgb(75, 31, 233);
+}
+.box{
+    border: 2px solid red;
+    margin:100px 27% 0 67px;
+    padding:0 0 45px 100px;
+}
+.box button{
+    margin-left: 60px;
+    padding: 5px;
+}
